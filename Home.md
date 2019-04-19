@@ -1,1 +1,4 @@
-Welcome to the Jajanken wiki!
+# Wikiの構成
+○ Package Construction
+   
+  主なパッケージ構成
