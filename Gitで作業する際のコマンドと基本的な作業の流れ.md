@@ -1,6 +1,7 @@
 # マージされた(した)とき
-### 全員がすること
+### 全員がすること(基本branchを切ったり作業をするときはした方が良いと思います)
 ```
+git checkout master
 git fetch
 git pull origin master
 ```
