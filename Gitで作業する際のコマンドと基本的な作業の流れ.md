@@ -5,6 +5,15 @@ git checkout master
 git fetch
 git pull origin master
 ```
+追記(2019/05/07): git fetchでは、削除したリモートブランチがローカルでは消えていない。  
+なので、
+```
+git checkout master
+git fetch --prune
+git pull origin master
+```
+このようにすると、削除されたリモートブランチがローカルでも削除される。
+
 ### ローカルにマージされたブランチを持っている人
 ```
 git branch -d "マージされたブランチと同じローカルブランチ" // マージされていらなくなったローカルブランチを削除
