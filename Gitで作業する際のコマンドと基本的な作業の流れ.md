@@ -16,6 +16,8 @@ git pull origin master
 
 ### ローカルにマージされたブランチを持っている人
 ```
+git checkout master
+git fetch --prune
 git branch -d "マージされたブランチと同じローカルブランチ" // マージされていらなくなったローカルブランチを削除
 ```
 
@@ -25,6 +27,12 @@ git branch -d "マージされたブランチと同じローカルブランチ" 
 git checkout master // masterブランチに移動
 git checkout -b "ブランチ名" // ブランチを作成してそのブランチに移動
 ```
+
+### 編集していたが前回のaddしたところまで戻したいとき
+```
+git checkout .
+```
+
 ### 変更が終わってリモートに上げる
 ```
 git add .
